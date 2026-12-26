@@ -1,6 +1,6 @@
 # Yamin Vahmian
 
-I’m a Ph.D. student in Computer and Information Science at the University of Colorado Colorado Springs (UCCS). I work as a Graduate Research Assistant in the Decision Science and Control Lab under the supervision of Prof. Keith Paarporn. I expect to graduate in May 2028.
+I’m a Ph.D. student in Computer and Information Science at the University of Colorado Colorado Springs (UCCS). I work as a Graduate Research Assistant in the Decision Science and Control Lab under the supervision of Prof. Keith Paarporn.
 
 My research focuses on game theory and how decisions by different populations affect a shared resource. My other interests include optimization, optimal control, algorithms, and scientific computing.
 
